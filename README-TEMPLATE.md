@@ -5,6 +5,9 @@ I am available for freelance opportunities. Contact me via my [e-mail](mailto:wo
 > [!CAUTION]
 > All of my projects, including READMEs, are **handwritten**. I only use LLM/Generative AI for occasional research and summaries, so everything you see here is the result of my own manual effort. Feel free to explore my work with that in mind.
 
+> [!CAUTION]
+> **A few recent projects** are AI-written or assisted. These are explicitly marked in their repository tags and descriptions, everything else follows the rule above.
+
 <p align="center">Discord:</p>
 <p align="center">
   <a href="https://discord.com/users/598134630104825856">

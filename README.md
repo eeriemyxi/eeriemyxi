@@ -24,18 +24,18 @@ here: https://github.com/orgs/eeriemyxi-contributions/repositories
 
 # Language Usage Statistics
 ```yaml
-[+] Python: 32.1%
-[-] TypeScript: 28.7%
+[+] Python: 32.3%
+[-] TypeScript: 29.2%
 [=] SCSS: 3.4%
-[~] Odin: 3.3%
-[×] Lua: 1.4%
+[~] Odin: 3.2%
+[×] Lua: 1.3%
 [&] Rust: 0.7%
 [*] C: 0.6%
-[.] Others: 29.3%
+[.] Others: 28.7%
 
 0% [++++---=~×&*...] 100%
 ```
 
-<sub>_Last updated on **2026-12-29 03:28:42** with [`eeriemyxi/txt-lang-stats`](https://github.com/eeriemyxi/txt-lang-stats)_</sub>
+<sub>_Last updated on **2026-12-29 16:54:44** with [`eeriemyxi/txt-lang-stats`](https://github.com/eeriemyxi/txt-lang-stats)_</sub>
 
 
